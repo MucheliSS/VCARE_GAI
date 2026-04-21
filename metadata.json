@@ -1,0 +1,6 @@
+{
+  "name": "Reasoning Prototype",
+  "description": "A research-ready prototype testing reasoning-first AI architecture with a two-session flow, safety logging, and de-identified export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ncid-cap-triage-01",
+    "title": "MOH/NCID Singapore: Initial Assessment and Triage of CAP",
+    "content": "According to Singapore National Centre for Infectious Diseases (NCID) and local MOH guidelines, initial investigations for suspected CAP include a chest radiograph to confirm the presence of infiltrates. FBC, U/E/Cr, and LFTs are standard for hospitalized patients. Routine sputum and blood cultures are generally not required for mild outpatient cases but are recommended for patients admitted to the hospital, especially those requiring ICU care or failing initial therapy. (Source: NCID Antibiotic Guidelines 2023 - https://www.ncid.sg/Health-Professionals/Diseases-and-Conditions/Pages/Community-Acquired-Pneumonia.aspx)",
+    "tags": ["cap-triage", "differentials"]
+  },
+  {
+    "id": "ncid-cap-severity-01",
+    "title": "MOH Singapore: Severity Assessment Tools",
+    "content": "NCID guidelines recommend standardized severity scoring using the CURB-65 or PSI (Pneumonia Severity Index). A CURB-65 score \u2265 2 indicates a higher risk of mortality and typically warrants hospital admission. Advanced age (\u2265 65) and significant comorbidities (e.g. COPD, diabetes, chronic kidney disease) should lower the threshold for admission in the local population. Value-based care emphasizes scoring accurately to prevent unnecessary admissions for CRB-65 of 0. (Source: MOH National Antimicrobial Guidelines - https://www.moh.gov.sg/docs/librariesprovider5/default-document-library/national-antimicrobial-guidelines-2022.pdf)",
+    "tags": ["severity", "diagnosis", "value-based-care"]
+  },
+  {
+    "id": "ncid-cap-abx-01",
+    "title": "ACE Singapore: Empirical Antibiotics for Typical inpatient CAP (Non-severe)",
+    "content": "Due to local epidemiology and high rates of macrolide resistance in Streptococcus pneumoniae in Singapore, ACE (Agency for Care Effectiveness) and NCID strictly recommend oral or IV Co-amoxiclav (Amoxicillin/Clavulanate) or Ceftriaxone monotherapy for non-severe inpatient CAP. Macrolides (e.g. oral Clarithromycin/Azithromycin) are strictly added ONLY if atypical pathogens (e.g., Mycoplasma pneumoniae, Legionella) are robustly suspected clinically. Avoid routine dual therapy to adhere to antimicrobial stewardship. (Source: ACE Appropriate Care Guide: Community-Acquired Pneumonia - https://www.ace-hta.gov.sg/healthcare-professionals/ace-clinical-guidances)",
+    "tags": ["antibiotics", "management", "ace-guidelines"]
+  },
+  {
+    "id": "ncid-cap-abx-02",
+    "title": "ACE Singapore: Empirical Antibiotics for Outpatient CAP (Mild)",
+    "content": "For clinically stable outpatients in Singapore, oral Amoxicillin or Co-amoxiclav remains a mainstay for typical pathogens given local resistance patterns. Monotherapy with an oral Macrolide (like Azithromycin or Clarithromycin) or Doxycycline is primarily reserved as a first-line agent when a clear clinical hallmark of atypical pneumonia exists or if the patient has a severe penicillin allergy. Good stewardship (Value-based care) dictates targeting the most likely pathogen to reduce community resistance. (Source: ACE Appropriate Care Guide: Community-Acquired Pneumonia - https://www.ace-hta.gov.sg/healthcare-professionals/ace-clinical-guidances)",
+    "tags": ["antibiotics", "management", "ace-guidelines", "value-based-care"]
+  },
+  {
+    "id": "ncid-cap-discharge-01",
+    "title": "MOH/NCID Singapore: IV to Oral Switch and Safetynetting",
+    "content": "Value-based antimicrobial stewardship protocols emphasize rapid IV-to-oral step-down to reduce length of stay and hospital-acquired infections. Patients can be stepped down safely when clinically stable: heart rate < 100/min, resolving tachypnea (RR < 24/min), afebrile (T \u2264 37.8\u00b0C) for \u2265 24 hours without chemical antipyresis, and able to swallow oral agents. Outpatient oral therapy can be completed up to a total of 5 to 7 days. (Source: MOH Antimicrobial Stewardship Program (ASP) Guidelines - https://www.moh.gov.sg/docs/librariesprovider5/default-document-library/antimicrobial-stewardship.pdf)",
+    "tags": ["discharge", "monitoring", "value-based-care"]
+  }
+]

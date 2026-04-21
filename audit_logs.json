@@ -1,0 +1,569 @@
+[
+  {
+    "event": "session_initiated",
+    "sessionIndex": 0,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:18:23.323Z"
+  },
+  {
+    "event": "case_started",
+    "sessionIndex": 0,
+    "caseId": "CASE-101",
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:18:24.490Z"
+  },
+  {
+    "event": "session_initiated",
+    "sessionIndex": 0,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:25:01.370Z"
+  },
+  {
+    "event": "case_started",
+    "sessionIndex": 0,
+    "caseId": "CASE-101",
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:25:02.259Z"
+  },
+  {
+    "event": "learner_reasoning_submitted",
+    "sessionType": "Control",
+    "nodeId": "node-1",
+    "inputLength": 2,
+    "rawText": "..",
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:25:06.333Z"
+  },
+  {
+    "event": "node_advanced",
+    "newNodeIndex": 1,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:25:08.118Z"
+  },
+  {
+    "event": "learner_reasoning_submitted",
+    "sessionType": "Control",
+    "nodeId": "node-2",
+    "inputLength": 2,
+    "rawText": "..",
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:25:09.829Z"
+  },
+  {
+    "event": "node_advanced",
+    "newNodeIndex": 2,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:25:10.817Z"
+  },
+  {
+    "event": "learner_reasoning_submitted",
+    "sessionType": "Control",
+    "nodeId": "node-3",
+    "inputLength": 2,
+    "rawText": "..",
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:25:12.457Z"
+  },
+  {
+    "event": "node_advanced",
+    "newNodeIndex": 3,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:25:13.536Z"
+  },
+  {
+    "event": "learner_reasoning_submitted",
+    "sessionType": "Control",
+    "nodeId": "node-4",
+    "inputLength": 2,
+    "rawText": "..",
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:25:15.054Z"
+  },
+  {
+    "event": "vbc_roundup_started",
+    "sessionIndex": 0,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:25:15.979Z"
+  },
+  {
+    "event": "session_completed",
+    "sessionIndex": 0,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:25:31.194Z"
+  },
+  {
+    "event": "session_initiated",
+    "sessionIndex": 1,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:25:32.635Z"
+  },
+  {
+    "event": "case_started",
+    "sessionIndex": 1,
+    "caseId": "CASE-102",
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:25:33.673Z"
+  },
+  {
+    "event": "learner_reasoning_submitted",
+    "sessionType": "Scaffolded",
+    "nodeId": "node-1",
+    "inputLength": 2,
+    "rawText": "..",
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:25:37.637Z"
+  },
+  {
+    "event": "retrieval_completed",
+    "citations": [
+      {
+        "id": "ncid-cap-triage-01",
+        "title": "MOH/NCID Singapore: Initial Assessment and Triage of CAP",
+        "content": "According to Singapore National Centre for Infectious Diseases (NCID) and local MOH guidelines, initial investigations for suspected CAP include a chest radiograph to confirm the presence of infiltrates. FBC, U/E/Cr, and LFTs are standard for hospitalized patients. Routine sputum and blood cultures are generally not required for mild outpatient cases but are recommended for patients admitted to the hospital, especially those requiring ICU care or failing initial therapy. (Source: NCID Antibiotic Guidelines 2023 - https://www.ncid.sg/Health-Professionals/Diseases-and-Conditions/Pages/Community-Acquired-Pneumonia.aspx)"
+      }
+    ],
+    "wasFallback": false,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:25:37.674Z"
+  },
+  {
+    "event": "ai_feedback_rendered",
+    "nodeId": "node-1",
+    "feedbackLength": 787,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:25:48.810Z"
+  },
+  {
+    "event": "node_advanced",
+    "newNodeIndex": 1,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:25:53.333Z"
+  },
+  {
+    "event": "learner_reasoning_submitted",
+    "sessionType": "Scaffolded",
+    "nodeId": "node-2",
+    "inputLength": 2,
+    "rawText": "..",
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:25:55.360Z"
+  },
+  {
+    "event": "retrieval_completed",
+    "citations": [
+      {
+        "id": "ncid-cap-severity-01",
+        "title": "MOH Singapore: Severity Assessment Tools",
+        "content": "NCID guidelines recommend standardized severity scoring using the CURB-65 or PSI (Pneumonia Severity Index). A CURB-65 score ≥ 2 indicates a higher risk of mortality and typically warrants hospital admission. Advanced age (≥ 65) and significant comorbidities (e.g. COPD, diabetes, chronic kidney disease) should lower the threshold for admission in the local population. Value-based care emphasizes scoring accurately to prevent unnecessary admissions for CRB-65 of 0. (Source: MOH National Antimicrobial Guidelines - https://www.moh.gov.sg/docs/librariesprovider5/default-document-library/national-antimicrobial-guidelines-2022.pdf)"
+      },
+      {
+        "id": "ncid-cap-abx-02",
+        "title": "ACE Singapore: Empirical Antibiotics for Outpatient CAP (Mild)",
+        "content": "For clinically stable outpatients in Singapore, oral Amoxicillin or Co-amoxiclav remains a mainstay for typical pathogens given local resistance patterns. Monotherapy with an oral Macrolide (like Azithromycin or Clarithromycin) or Doxycycline is primarily reserved as a first-line agent when a clear clinical hallmark of atypical pneumonia exists or if the patient has a severe penicillin allergy. Good stewardship (Value-based care) dictates targeting the most likely pathogen to reduce community resistance. (Source: ACE Appropriate Care Guide: Community-Acquired Pneumonia - https://www.ace-hta.gov.sg/healthcare-professionals/ace-clinical-guidances)"
+      },
+      {
+        "id": "ncid-cap-discharge-01",
+        "title": "MOH/NCID Singapore: IV to Oral Switch and Safetynetting",
+        "content": "Value-based antimicrobial stewardship protocols emphasize rapid IV-to-oral step-down to reduce length of stay and hospital-acquired infections. Patients can be stepped down safely when clinically stable: heart rate < 100/min, resolving tachypnea (RR < 24/min), afebrile (T ≤ 37.8°C) for ≥ 24 hours without chemical antipyresis, and able to swallow oral agents. Outpatient oral therapy can be completed up to a total of 5 to 7 days. (Source: MOH Antimicrobial Stewardship Program (ASP) Guidelines - https://www.moh.gov.sg/docs/librariesprovider5/default-document-library/antimicrobial-stewardship.pdf)"
+      }
+    ],
+    "wasFallback": false,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:25:55.399Z"
+  },
+  {
+    "event": "ai_feedback_rendered",
+    "nodeId": "node-2",
+    "feedbackLength": 512,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:26:05.836Z"
+  },
+  {
+    "event": "node_advanced",
+    "newNodeIndex": 2,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:28:10.899Z"
+  },
+  {
+    "event": "learner_reasoning_submitted",
+    "sessionType": "Scaffolded",
+    "nodeId": "node-3",
+    "inputLength": 2,
+    "rawText": "..",
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:28:13.365Z"
+  },
+  {
+    "event": "retrieval_completed",
+    "citations": [
+      {
+        "id": "ncid-cap-severity-01",
+        "title": "MOH Singapore: Severity Assessment Tools",
+        "content": "NCID guidelines recommend standardized severity scoring using the CURB-65 or PSI (Pneumonia Severity Index). A CURB-65 score ≥ 2 indicates a higher risk of mortality and typically warrants hospital admission. Advanced age (≥ 65) and significant comorbidities (e.g. COPD, diabetes, chronic kidney disease) should lower the threshold for admission in the local population. Value-based care emphasizes scoring accurately to prevent unnecessary admissions for CRB-65 of 0. (Source: MOH National Antimicrobial Guidelines - https://www.moh.gov.sg/docs/librariesprovider5/default-document-library/national-antimicrobial-guidelines-2022.pdf)"
+      },
+      {
+        "id": "ncid-cap-abx-01",
+        "title": "ACE Singapore: Empirical Antibiotics for Typical inpatient CAP (Non-severe)",
+        "content": "Due to local epidemiology and high rates of macrolide resistance in Streptococcus pneumoniae in Singapore, ACE (Agency for Care Effectiveness) and NCID strictly recommend oral or IV Co-amoxiclav (Amoxicillin/Clavulanate) or Ceftriaxone monotherapy for non-severe inpatient CAP. Macrolides (e.g. oral Clarithromycin/Azithromycin) are strictly added ONLY if atypical pathogens (e.g., Mycoplasma pneumoniae, Legionella) are robustly suspected clinically. Avoid routine dual therapy to adhere to antimicrobial stewardship. (Source: ACE Appropriate Care Guide: Community-Acquired Pneumonia - https://www.ace-hta.gov.sg/healthcare-professionals/ace-clinical-guidances)"
+      },
+      {
+        "id": "ncid-cap-abx-02",
+        "title": "ACE Singapore: Empirical Antibiotics for Outpatient CAP (Mild)",
+        "content": "For clinically stable outpatients in Singapore, oral Amoxicillin or Co-amoxiclav remains a mainstay for typical pathogens given local resistance patterns. Monotherapy with an oral Macrolide (like Azithromycin or Clarithromycin) or Doxycycline is primarily reserved as a first-line agent when a clear clinical hallmark of atypical pneumonia exists or if the patient has a severe penicillin allergy. Good stewardship (Value-based care) dictates targeting the most likely pathogen to reduce community resistance. (Source: ACE Appropriate Care Guide: Community-Acquired Pneumonia - https://www.ace-hta.gov.sg/healthcare-professionals/ace-clinical-guidances)"
+      },
+      {
+        "id": "ncid-cap-discharge-01",
+        "title": "MOH/NCID Singapore: IV to Oral Switch and Safetynetting",
+        "content": "Value-based antimicrobial stewardship protocols emphasize rapid IV-to-oral step-down to reduce length of stay and hospital-acquired infections. Patients can be stepped down safely when clinically stable: heart rate < 100/min, resolving tachypnea (RR < 24/min), afebrile (T ≤ 37.8°C) for ≥ 24 hours without chemical antipyresis, and able to swallow oral agents. Outpatient oral therapy can be completed up to a total of 5 to 7 days. (Source: MOH Antimicrobial Stewardship Program (ASP) Guidelines - https://www.moh.gov.sg/docs/librariesprovider5/default-document-library/antimicrobial-stewardship.pdf)"
+      }
+    ],
+    "wasFallback": false,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:28:13.403Z"
+  },
+  {
+    "event": "ai_feedback_rendered",
+    "nodeId": "node-3",
+    "feedbackLength": 510,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:28:23.379Z"
+  },
+  {
+    "event": "node_advanced",
+    "newNodeIndex": 3,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:28:25.878Z"
+  },
+  {
+    "event": "learner_reasoning_submitted",
+    "sessionType": "Scaffolded",
+    "nodeId": "node-4",
+    "inputLength": 2,
+    "rawText": "..",
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:28:29.350Z"
+  },
+  {
+    "event": "retrieval_completed",
+    "citations": [
+      {
+        "id": "ncid-cap-discharge-01",
+        "title": "MOH/NCID Singapore: IV to Oral Switch and Safetynetting",
+        "content": "Value-based antimicrobial stewardship protocols emphasize rapid IV-to-oral step-down to reduce length of stay and hospital-acquired infections. Patients can be stepped down safely when clinically stable: heart rate < 100/min, resolving tachypnea (RR < 24/min), afebrile (T ≤ 37.8°C) for ≥ 24 hours without chemical antipyresis, and able to swallow oral agents. Outpatient oral therapy can be completed up to a total of 5 to 7 days. (Source: MOH Antimicrobial Stewardship Program (ASP) Guidelines - https://www.moh.gov.sg/docs/librariesprovider5/default-document-library/antimicrobial-stewardship.pdf)"
+      }
+    ],
+    "wasFallback": false,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:28:29.395Z"
+  },
+  {
+    "event": "generation_failed_closed",
+    "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\"status\":\"RESOURCE_EXHAUSTED\"}}",
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:28:29.817Z"
+  },
+  {
+    "event": "vbc_roundup_started",
+    "sessionIndex": 1,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:28:31.746Z"
+  },
+  {
+    "event": "session_completed",
+    "sessionIndex": 1,
+    "userId": "P900",
+    "timestamp": "2026-04-21T04:28:33.672Z"
+  },
+  {
+    "event": "study_consented",
+    "flow": "B_A",
+    "newUserId": "100ced44-676b-4854-9de8-4d29b2ca6ba5",
+    "userId": "anonymous",
+    "timestamp": "2026-04-21T04:29:53.717Z"
+  },
+  {
+    "event": "session_initiated",
+    "sessionIndex": 0,
+    "userId": "P901",
+    "timestamp": "2026-04-21T04:30:02.263Z"
+  },
+  {
+    "event": "case_started",
+    "sessionIndex": 0,
+    "caseId": "CASE-101",
+    "userId": "P901",
+    "timestamp": "2026-04-21T04:30:07.210Z"
+  },
+  {
+    "event": "learner_reasoning_submitted",
+    "sessionType": "Scaffolded",
+    "nodeId": "node-1",
+    "inputLength": 237,
+    "rawText": "Initial differential considerations include community-acquired pneumonia given the productive cough, fever, and respiratory symptoms. Other considerations: acute bronchitis, influenza. Will proceed with chest imaging and laboratory work.",
+    "userId": "P901",
+    "timestamp": "2026-04-21T04:30:21.693Z"
+  },
+  {
+    "event": "retrieval_completed",
+    "citations": [
+      {
+        "id": "ncid-cap-triage-01",
+        "title": "MOH/NCID Singapore: Initial Assessment and Triage of CAP",
+        "content": "According to Singapore National Centre for Infectious Diseases (NCID) and local MOH guidelines, initial investigations for suspected CAP include a chest radiograph to confirm the presence of infiltrates. FBC, U/E/Cr, and LFTs are standard for hospitalized patients. Routine sputum and blood cultures are generally not required for mild outpatient cases but are recommended for patients admitted to the hospital, especially those requiring ICU care or failing initial therapy. (Source: NCID Antibiotic Guidelines 2023 - https://www.ncid.sg/Health-Professionals/Diseases-and-Conditions/Pages/Community-Acquired-Pneumonia.aspx)"
+      }
+    ],
+    "wasFallback": false,
+    "userId": "P901",
+    "timestamp": "2026-04-21T04:30:21.739Z"
+  },
+  {
+    "event": "generation_failed_closed",
+    "error": "{\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \",\"status\":\"RESOURCE_EXHAUSTED\"}}",
+    "userId": "P901",
+    "timestamp": "2026-04-21T04:30:22.576Z"
+  },
+  {
+    "event": "node_advanced",
+    "newNodeIndex": 1,
+    "userId": "P901",
+    "timestamp": "2026-04-21T04:30:30.120Z"
+  },
+  {
+    "event": "study_consented",
+    "flow": "A_B",
+    "newUserId": "7d0cdb5a-8ec5-439a-85ae-4c0b29c068c4",
+    "userId": "anonymous",
+    "timestamp": "2026-04-21T04:35:24.003Z"
+  },
+  {
+    "event": "session_initiated",
+    "sessionIndex": 0,
+    "userId": "P902",
+    "timestamp": "2026-04-21T04:35:32.837Z"
+  },
+  {
+    "event": "case_started",
+    "sessionIndex": 0,
+    "caseId": "CASE-101",
+    "userId": "P902",
+    "timestamp": "2026-04-21T04:35:38.231Z"
+  },
+  {
+    "event": "learner_reasoning_submitted",
+    "sessionType": "Control",
+    "nodeId": "node-1",
+    "inputLength": 279,
+    "rawText": "Given the clinical presentation of fever, productive cough with rusty sputum, pleuritic chest pain, and tachycardia, community-acquired pneumonia is high on the differential. Will initiate chest imaging and laboratory workup including CBC and blood cultures to confirm diagnosis.",
+    "userId": "P902",
+    "timestamp": "2026-04-21T04:35:59.744Z"
+  },
+  {
+    "event": "node_advanced",
+    "newNodeIndex": 1,
+    "userId": "P902",
+    "timestamp": "2026-04-21T04:36:14.252Z"
+  },
+  {
+    "event": "logs_exported_safely",
+    "timestamp": "2026-04-21T04:36:24.785Z"
+  },
+  {
+    "event": "learner_reasoning_submitted",
+    "sessionType": "Control",
+    "nodeId": "node-2",
+    "inputLength": 295,
+    "rawText": "Consolidation on imaging and elevated WBC with left shift confirm pneumonia diagnosis. This patient would benefit from inpatient hospitalization given age, underlying hypertension, and moderate severity. Recommend general medical ward or ICU depending on oxygenation response to initial therapy.",
+    "userId": "P902",
+    "timestamp": "2026-04-21T04:36:56.826Z"
+  },
+  {
+    "event": "node_advanced",
+    "newNodeIndex": 2,
+    "userId": "P902",
+    "timestamp": "2026-04-21T04:37:09.153Z"
+  },
+  {
+    "event": "learner_reasoning_submitted",
+    "sessionType": "Control",
+    "nodeId": "node-3",
+    "inputLength": 362,
+    "rawText": "For community-acquired pneumonia in this elderly patient with underlying hypertension, empiric antibiotic therapy with a respiratory fluoroquinolone (levofloxacin) or beta-lactam plus macrolide combination would be appropriate. Consider local resistance patterns and patient allergies. Supportive care with oxygen, hydration, and monitoring of clinical response.",
+    "userId": "P902",
+    "timestamp": "2026-04-21T04:37:34.730Z"
+  },
+  {
+    "event": "node_advanced",
+    "newNodeIndex": 3,
+    "userId": "P902",
+    "timestamp": "2026-04-21T04:37:47.507Z"
+  },
+  {
+    "event": "learner_reasoning_submitted",
+    "sessionType": "Control",
+    "nodeId": "node-4",
+    "inputLength": 401,
+    "rawText": "Patient demonstrating appropriate clinical response with defervescence and improved respiratory status. Continue current antimicrobial therapy for total 5-7 day course. Monitor vital signs closely, reassess after 48-72 hours. Once patient is clinically stable, afebrile, and tolerating oral intake, discharge planning can proceed. Patient should follow-up with primary care physician within 1-2 weeks.",
+    "userId": "P902",
+    "timestamp": "2026-04-21T04:38:14.247Z"
+  },
+  {
+    "event": "vbc_roundup_started",
+    "sessionIndex": 0,
+    "userId": "P902",
+    "timestamp": "2026-04-21T04:41:28.445Z"
+  },
+  {
+    "event": "session_completed",
+    "sessionIndex": 0,
+    "userId": "P902",
+    "timestamp": "2026-04-21T04:42:25.910Z"
+  },
+  {
+    "event": "study_consented",
+    "flow": "A_B",
+    "newUserId": "a9d96aa8-0c4d-4fc9-8662-d4c2fe22a542",
+    "userId": "anonymous",
+    "timestamp": "2026-04-21T04:46:05.976Z"
+  },
+  {
+    "event": "logs_exported_safely",
+    "timestamp": "2026-04-21T04:46:12.790Z"
+  },
+  {
+    "event": "study_consented",
+    "flow": "B_A",
+    "newUserId": "a89f6582-3c46-474c-91cb-668c5b7f7ab1",
+    "userId": "anonymous",
+    "timestamp": "2026-04-21T04:55:30.798Z"
+  },
+  {
+    "event": "study_consented",
+    "flow": "B_A",
+    "newUserId": "59f992e4-4e55-4d92-ba71-2a19b66ff36f",
+    "userId": "anonymous",
+    "timestamp": "2026-04-21T04:55:35.810Z"
+  },
+  {
+    "event": "session_initiated",
+    "sessionIndex": 0,
+    "userId": "P903",
+    "timestamp": "2026-04-21T04:55:37.012Z"
+  },
+  {
+    "event": "case_started",
+    "sessionIndex": 0,
+    "caseId": "CASE-101",
+    "userId": "P903",
+    "timestamp": "2026-04-21T04:55:38.130Z"
+  },
+  {
+    "event": "study_consented",
+    "flow": "B_A",
+    "newUserId": "e513e32a-66fd-4af0-a632-084b82275b84",
+    "userId": "anonymous",
+    "timestamp": "2026-04-21T04:55:45.872Z"
+  },
+  {
+    "event": "study_consented",
+    "flow": "A_B",
+    "newUserId": "ca08ef44-bd46-4b85-a780-3b0b6c4a0e3d",
+    "userId": "anonymous",
+    "timestamp": "2026-04-21T05:10:14.812Z"
+  },
+  {
+    "event": "session_initiated",
+    "sessionIndex": 0,
+    "userId": "P904",
+    "timestamp": "2026-04-21T05:10:28.386Z"
+  },
+  {
+    "event": "case_started",
+    "sessionIndex": 0,
+    "caseId": "CASE-101",
+    "userId": "P904",
+    "timestamp": "2026-04-21T05:10:37.163Z"
+  },
+  {
+    "event": "learner_reasoning_submitted",
+    "sessionType": "Control",
+    "nodeId": "node-1",
+    "inputLength": 173,
+    "rawText": "Clinical presentation consistent with lower respiratory tract infection. Key differentials: pneumonia, acute bronchitis. Will proceed with chest imaging and labs to confirm.",
+    "userId": "P904",
+    "timestamp": "2026-04-21T05:10:59.081Z"
+  },
+  {
+    "event": "study_consented",
+    "flow": "B_A",
+    "newUserId": "d3933b8d-4cf8-47ed-bdb2-143f65decede",
+    "userId": "anonymous",
+    "timestamp": "2026-04-21T05:11:23.381Z"
+  },
+  {
+    "event": "logs_exported_safely",
+    "timestamp": "2026-04-21T05:12:04.463Z"
+  },
+  {
+    "event": "logs_exported_safely",
+    "timestamp": "2026-04-21T05:14:48.669Z"
+  },
+  {
+    "event": "logs_exported_safely",
+    "timestamp": "2026-04-21T05:17:18.664Z"
+  },
+  {
+    "event": "logs_exported_safely",
+    "timestamp": "2026-04-21T05:19:20.607Z"
+  },
+  {
+    "event": "logs_exported_safely",
+    "timestamp": "2026-04-21T05:21:45.688Z"
+  },
+  {
+    "event": "logs_exported_safely",
+    "timestamp": "2026-04-21T06:22:57.625Z"
+  },
+  {
+    "event": "logs_exported_safely",
+    "timestamp": "2026-04-21T06:23:19.134Z"
+  },
+  {
+    "event": "session_initiated",
+    "sessionIndex": 0,
+    "userId": "P905",
+    "timestamp": "2026-04-21T06:23:22.981Z"
+  },
+  {
+    "event": "logs_exported_safely",
+    "timestamp": "2026-04-21T06:23:36.554Z"
+  },
+  {
+    "event": "logs_exported_safely",
+    "timestamp": "2026-04-21T06:24:01.251Z"
+  },
+  {
+    "event": "logs_exported_safely",
+    "timestamp": "2026-04-21T06:26:17.550Z"
+  },
+  {
+    "event": "logs_exported_safely",
+    "timestamp": "2026-04-21T06:44:10.527Z"
+  },
+  {
+    "event": "session_initiated",
+    "sessionIndex": 0,
+    "userId": "P905",
+    "timestamp": "2026-04-21T06:44:25.774Z"
+  },
+  {
+    "event": "case_started",
+    "sessionIndex": 0,
+    "caseId": "CASE-101",
+    "userId": "P905",
+    "timestamp": "2026-04-21T06:44:26.991Z"
+  },
+  {
+    "event": "logs_exported_safely",
+    "timestamp": "2026-04-21T06:44:34.307Z"
+  }
+]

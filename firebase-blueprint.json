@@ -1,0 +1,65 @@
+{
+  "entities": {
+    "AdminProfile": {
+      "title": "Admin Profile",
+      "description": "Indicates a user has administrative privileges.",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "description": "Admin's verified email address."
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "Timestamp of creation."
+        }
+      },
+      "required": ["email", "createdAt"]
+    },
+    "StudyState": {
+      "title": "User Study State",
+      "description": "Tracking the overall state of a participant's study progress.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "flow": { "type": "string" },
+        "currentSessionIndex": { "type": "number" },
+        "sessionsCompleted": { "type": "number" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["userId", "flow", "currentSessionIndex", "sessionsCompleted", "updatedAt"]
+    },
+    "TelemetryLog": {
+      "title": "Telemetry Log",
+      "description": "A single logged event during the study.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "event": { "type": "string" },
+        "timestamp": { "type": "string" },
+        "flow": { "type": "string" },
+        "sessionIndex": { "type": "number" },
+        "nodeId": { "type": "string" },
+        "rawText": { "type": "string" },
+        "feedbackLength": { "type": "number" },
+        "susScores": { "type": "object" },
+        "reflectionRaw": { "type": "string" }
+      },
+      "required": ["userId", "event", "timestamp"]
+    }
+  },
+  "firestore": {
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminProfile" },
+      "description": "List of administrators"
+    },
+    "/study_states/{userId}": {
+      "schema": { "$ref": "#/entities/StudyState" },
+      "description": "Persistent state for the user's progress through the study phases."
+    },
+    "/audit_logs/{logId}": {
+      "schema": { "$ref": "#/entities/TelemetryLog" },
+      "description": "Append-only telemetry logs from participants."
+    }
+  }
+}

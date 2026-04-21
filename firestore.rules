@@ -1,0 +1,71 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} { allow read, write: if false; }
+
+    function isSignedIn() { return request.auth != null; }
+    function isAdmin() { return isSignedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid)); }
+    function incoming() { return request.resource.data; }
+    function existing() { return resource.data; }
+    function isValidId(id) { return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$'); }
+
+    function isValidTelemetryLog(data) {
+      return data.keys().hasAll(['userId', 'event', 'timestamp'])
+        && data.userId is string && data.userId.size() <= 128 && data.userId == request.auth.uid
+        && data.event is string && data.event.size() <= 100
+        && data.timestamp == request.time
+        && (!('flow' in data) || (data.flow is string && data.flow.size() <= 50))
+        && (!('nodeId' in data) || (data.nodeId is string && data.nodeId.size() <= 100))
+        && (!('rawText' in data) || (data.rawText is string && data.rawText.size() <= 10000))
+        && (!('errorType' in data) || (data.errorType is string && data.errorType.size() <= 1000))
+        && (!('reflectionRaw' in data) || (data.reflectionRaw is string && data.reflectionRaw.size() <= 5000))
+        && (!('sessionType' in data) || (data.sessionType is string && data.sessionType.size() <= 50))
+        && (!('inputLength' in data) || (data.inputLength is number))
+        && (!('feedbackLength' in data) || (data.feedbackLength is number))
+        && (!('sessionIndex' in data) || (data.sessionIndex is number))
+        && (!('newNodeIndex' in data) || (data.newNodeIndex is number))
+        && (!('caseId' in data) || (data.caseId is string && data.caseId.size() <= 100))
+        && (!('newUserId' in data) || (data.newUserId is string && data.newUserId.size() <= 100))
+        && (!('wasFallback' in data) || (data.wasFallback is bool))
+        && (!('citations' in data) || (data.citations is list))
+        && (!('susScores' in data) || (data.susScores is map));
+    }
+
+    match /admins/{adminId} {
+      allow read: if isSignedIn();
+      allow write: if false; // Only populated via Server Admin SDK or manual database insertion
+    }
+
+    match /audit_logs/{logId} {
+      allow read: if isAdmin() || (isSignedIn() && resource.data.userId == request.auth.uid);
+      allow create: if isSignedIn() && isValidId(logId) && isValidTelemetryLog(incoming());
+      allow update, delete: if false; // Append-only logs
+    }
+    
+    match /study_states/{userId} {
+      function isValidStudyState(data) {
+         return data.keys().hasAll(['userId', 'flow', 'currentSessionIndex', 'sessionsCompleted', 'updatedAt'])
+           && data.userId is string && data.userId == request.auth.uid
+           && data.flow is string && (data.flow == 'A_B' || data.flow == 'B_A')
+           && data.currentSessionIndex is number
+           && data.sessionsCompleted is number
+           && data.updatedAt == request.time;
+      }
+
+      allow get: if isAdmin() || (isSignedIn() && request.auth.uid == userId);
+      allow list: if isAdmin();
+      
+      allow create: if isSignedIn() 
+                    && isValidId(userId) 
+                    && userId == request.auth.uid 
+                    && isValidStudyState(incoming());
+                    
+      allow update: if isSignedIn() 
+                    && userId == request.auth.uid
+                    && isValidStudyState(incoming())
+                    && incoming().userId == existing().userId;
+                    
+      allow delete: if isAdmin();
+    }
+  }
+}

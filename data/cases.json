@@ -1,0 +1,62 @@
+[
+  {
+    "id": "CASE-101",
+    "title": "Case 01: 68M - Acute Respiratory Symptoms",
+    "nodes": [
+      {
+        "id": "node-1",
+        "title": "Node 1: Presentation & Triage",
+        "text": "A 68-year-old male with a history of essential hypertension presents to the ED. He has a 3-day history of a productive cough with 'rusty' sputum, fever (38.8°C), and right-sided pleuritic chest pain. He appears mildly confused.\n\nVitals:\n- HR: 110 bpm\n- BP: 105/65 mmHg\n- RR: 26 /min\n- SpO2: 93% on room air.\n\nOutline your initial cognitive process: what differentials are you considering and what steps will you take to evaluate them?",
+        "tags": ["cap-triage", "differentials"]
+      },
+      {
+        "id": "node-2",
+        "title": "Node 2: Diagnosis & Severity Assessment",
+        "text": "Initial investigations return:\n- CXR: Clear consolidation in the right lower lobe.\n- FBC: WBC 14.5 x 10^9/L with neutrophilia.\n- Urea: 8.0 mmol/L.\n\nSynthesize these findings to form a definitive diagnosis. How would you stratify this patient's risk, and what level of care (e.g., outpatient, general ward, ICU) is appropriate?",
+        "tags": ["severity", "diagnosis", "value-based-care"]
+      },
+      {
+        "id": "node-3",
+        "title": "Node 3: Pharmacological Management",
+        "text": "You conclude the patient requires admission to the general medical ward. The patient has no known drug allergies. Detail your initial antimicrobial strategy and justify it based on local epidemiology and stewardship principles.",
+        "tags": ["antibiotics", "management", "ace-guidelines"]
+      },
+      {
+        "id": "node-4",
+        "title": "Node 4: Monitoring & Disposition",
+        "text": "On day 3 of admission, the patient has been afebrile for 24 hours. The RR is 18/min, and he is tolerating an oral diet with a resolving cough. Outline your parameters for therapy step-down and readiness for discharge.",
+        "tags": ["discharge", "monitoring", "value-based-care"]
+      }
+    ]
+  },
+  {
+    "id": "CASE-102",
+    "title": "Case 02: 35F - Prolonged Cough and Malaise",
+    "nodes": [
+      {
+        "id": "node-1",
+        "title": "Node 1: Presentation & Triage",
+        "text": "A 35-year-old female presents to the primary care clinic with a 2-week history of worsening dry cough, low-grade fever (37.6°C), and significant malaise. She has no significant past medical history.\n\nVitals:\n- HR: 88 bpm\n- BP: 115/75 mmHg\n- RR: 16 /min\n- SpO2: 98% on room air.\n\nDetail your thought process: what conditions are you considering and how will you investigate them in this outpatient setting?",
+        "tags": ["cap-triage", "differentials"]
+      },
+      {
+        "id": "node-2",
+        "title": "Node 2: Diagnosis & Severity Assessment",
+        "text": "A chest X-ray performed at the polyclinic shows diffuse, patchy bilateral interstitial infiltrates. White cell count is normal. What is your synthesized diagnosis and how do you evaluate the clinical severity?",
+        "tags": ["severity", "diagnosis", "value-based-care"]
+      },
+      {
+        "id": "node-3",
+        "title": "Node 3: Pharmacological Management",
+        "text": "Based on her clinical stability, you elect for outpatient management. What specific medication regimen will you initiate, and why is it preferred over alternatives in the local context?",
+        "tags": ["antibiotics", "management", "ace-guidelines", "value-based-care"]
+      },
+      {
+        "id": "node-4",
+        "title": "Node 4: Monitoring & Disposition",
+        "text": "You prepare to discharge her with your prescribed medications. Formulate the specific safety netting and follow-up advice you will provide to this patient.",
+        "tags": ["discharge", "monitoring"]
+      }
+    ]
+  }
+]
